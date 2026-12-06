@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanjun Yoo</title>
+<meta name="description" content="Hanjun Yoo — robot learning.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3b73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f2c14e'%3EHY%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #fbfaf7; --ink: #1d2230; --ink-2: #4a5163; --muted: #7c8293;
+  --line: #e6e3dc; --accent: #1f4fa3; --accent-soft: #eaf0fb; --gold: #c98a12; --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1220; --ink: #e8eaf1; --ink-2: #b4bacb; --muted: #858ca0;
+    --line: #232a3d; --accent: #8db4ff; --accent-soft: #18213a; --gold: #f2c14e; --card: #141a2b;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+nav.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 52px; }
+nav.top .me { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+nav.top ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 14.5px; }
+nav.top ul a { color: var(--ink-2); }
+
+header.hero { display: grid; grid-template-columns: 1fr 230px; gap: 44px; align-items: center; padding: 56px 0 36px; }
+h1 { font-size: 40px; line-height: 1.1; margin: 0 0 18px; letter-spacing: -0.025em; }
+h1 .ko { font-weight: 500; color: var(--muted); font-size: 0.62em; margin-left: 8px; letter-spacing: 0; }
+.bio p { margin: 0 0 12px; color: var(--ink-2); }
+.bio b { color: var(--ink); font-weight: 650; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding: 0; list-style: none; }
+.links a { display: inline-flex; align-items: center; gap: 7px; padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font-size: 14px; font-weight: 550; }
+.links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.links svg { width: 15px; height: 15px; fill: currentColor; }
+.photo { position: relative; }
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 40px -18px rgba(15, 25, 60, 0.55); }
+
+section { padding: 30px 0 8px; border-top: 1px solid var(--line); }
+h2 { font-size: 22px; letter-spacing: -0.015em; margin: 0 0 16px; }
+h2 small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 10px; letter-spacing: 0; }
+
+
+.pub { display: grid; grid-template-columns: 240px 1fr; gap: 26px; padding: 18px; margin: 0 -18px 14px; border-radius: 14px; }
+.pub.hl { background: var(--accent-soft); }
+.pub .thumb { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; background: #000; align-self: start; }
+.pub .thumb video, .pub .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pub .thumb.img { background: #fff; border: 1px solid var(--line); }
+.pub .thumb.img img { object-fit: contain; }
+.pub .title { font-size: 17px; font-weight: 650; line-height: 1.35; margin: 0 0 6px; color: var(--ink); }
+.pub .authors { margin: 0 0 4px; font-size: 14.5px; color: var(--ink-2); }
+.pub .authors b { color: var(--ink); }
+.pub .venue { margin: 0 0 8px; font-size: 14.5px; color: var(--ink); font-style: italic; }
+.pub .tag { font-style: normal; font-size: 12px; font-weight: 650; color: var(--gold); border: 1px solid currentColor; border-radius: 5px; padding: 0 6px; margin-left: 6px; }
+.pub .tldr { margin: 0 0 10px; font-size: 14.5px; color: var(--ink-2); }
+.pub .plinks { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; font-weight: 600; }
+.note { font-size: 13px; color: var(--muted); margin: -4px 0 14px; }
+
+footer { border-top: 1px solid var(--line); margin-top: 26px; padding: 22px 0 40px; color: var(--muted); font-size: 13.5px; }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 720px) {
+  nav.top ul { gap: 14px; }
+  header.hero { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
+  .photo { order: -1; width: 170px; }
+  h1 { font-size: 32px; }
+  .pub { grid-template-columns: 1fr; gap: 14px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="me" href="#">Hanjun Yoo</a>
+    <ul>
+      <li><a href="#research">Publications</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <h1>Hanjun Yoo</h1>
+      <div class="bio">
+        <p>I work on <b>robot learning</b>. I was a visiting student at <a href="https://bair.berkeley.edu" target="_blank" rel="noopener">UC Berkeley</a>, where I worked with <a href="https://people.eecs.berkeley.edu/~trevor/" target="_blank" rel="noopener">Prof. Trevor Darrell</a>'s group.</p>
+        <p>I'm interested in how <b>foundation-model agents</b> can write, test and improve the programs that control robots, and in making that self-improvement work on <b>real hardware</b>.</p>
+        <p>Feel free to reach out if you'd like to chat or collaborate!</p>
+      </div>
+      <ul class="links">
+        <li><a href="mailto:lukehanjun@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.2V17h16V7.2l-8 5.6-8-5.6ZM5.4 7l6.6 4.6L18.6 7H5.4Z"/></svg>Email</a></li>
+        <li><a href="https://scholar.google.com/citations?user=J7kLiHcAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 9l4 2.6V17c0 2.2 3.1 4 7 4s7-1.8 7-4v-5.4L21 10v6h2V9L12 2Zm5 15c0 .9-2 2-5 2s-5-1.1-5-2v-4.1l5 3.2 5-3.2V17Zm-5-3.3L4.7 9 12 4.3 19.3 9 12 13.7Z"/></svg>Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/hanjun-yoo-2063202b2/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="photo"><img src="images/profile.jpg" alt="Hanjun Yoo at Twin Peaks, San Francisco" width="480" height="640"></div>
+  </header>
+
+   <section id="research">
+    <h2>Publications<small>* equal contribution</small></h2>
+
+    <article class="pub hl">
+      <a class="thumb" href="https://rally-robot.github.io" target="_blank" rel="noopener">
+        <video src="images/rally.mp4" poster="images/rally.jpg" autoplay muted loop playsinline preload="metadata" aria-label="RALLY teaser"></video>
+      </a>
+      <div>
+        <p class="title"><a href="https://rally-robot.github.io" target="_blank" rel="noopener" style="color:inherit">Structuring Robotic Harnesses Through Adversarial and Collaborative Play</a></p>
+        <p class="authors"><b>Hanjun Yoo*</b>, Kelvin Li*, Kian Hosseinkhani*, Kaito Suzuki, Youngwoon Lee, Ke Li, Trevor Darrell, Roei Herzig</p>
+        <p class="venue">arXiv · 2026</p>
+        <p class="tldr">An agent plays against and alongside a robotic harness, turning self-improvement into a game. Refined only in simulation, the harness reaches 92.5% on new real-world tasks.</p>
+        <div class="plinks">
+          <a href="https://rally-robot.github.io" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2611.37676" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+    <article class="pub">
+      <a class="thumb img" href="https://agima.net/" target="_blank" rel="noopener"><img src="images/agima.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="title"><a href="https://agima.net/" target="_blank" rel="noopener" style="color:inherit">Train An Imaginative Agent</a></p>
+        <p class="authors">Jiaxin Ge, Junyi Zhang, Tianning Chai, <b>Hanjun Yoo</b>, Chenyang Wang, Xiuyu Li, Weijia Shi, XuDong Wang, Sewon Min, Luke Zettlemoyer, Trevor Darrell, Haiwen Feng</p>
+        <p class="venue">arXiv · 2026</p>
+        <p class="tldr">Agima trains a single omni model to propose actions, imagine their outcomes, and plan over those imagined futures.</p>
+        <div class="plinks">
+          <a href="https://agima.net/" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2610.26845" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <a class="thumb img" href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener"><img src="images/cohub.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="title"><a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener" style="color:inherit">CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</a></p>
+        <p class="authors">Hyunjin Park, Jebeom Chae, Minwoo Park, Sunghyun Park, <b>Hanjun Yoo</b>, Seoyeon Choi, Soochul Yoo, Joohwan Seo, Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi</p>
+        <p class="venue">arXiv · 2026</p>
+        <p class="tldr">Ten collaborative tasks for teams of two or three humanoids under egocentric vision, with multi-operator VR teleoperation demonstrations.</p>
+        <div class="plinks">
+          <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2609.34782" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <a class="thumb img" href="https://playful-rats.github.io/" target="_blank" rel="noopener"><img src="images/rats.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="title"><a href="https://playful-rats.github.io/" target="_blank" rel="noopener" style="color:inherit">Playful Agentic Robot Learning</a></p>
+        <p class="authors">Junyi Zhang*, Jiaxin Ge*, <b>Hanjun Yoo*</b>, Letian Fu, Zihan Yang, Yaowei Liu, Raj Saravanan, Shaofeng Yin, Justin Yu, Dantong Niu, Zirui Wang, Roei Herzig, Ken Goldberg, Yutong Bai, David M. Chan, Ion Stoica, Angjoo Kanazawa, Jiahui Lei, Haiwen Feng, Trevor Darrell</p>
+        <p class="venue">CoRL · 2026<span class="tag">Spotlight</span></p>
+        <p class="tldr">RATs, a robotics agent team, builds a persistent library of robot-code skills through self-directed play before downstream tasks arrive.</p>
+        <div class="plinks">
+          <a href="https://playful-rats.github.io/" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2606.19419" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hanjun Yoo</span>
+  </div>
+</footer>
+</body>
+</html>
