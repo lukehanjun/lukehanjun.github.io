@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hanjun Yoo</title>
 <meta name="description" content="Hanjun Yoo — robot learning.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3b73'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23f2c14e'%3EHY%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 14v-4a6 6 0 0 1 12 0v4' fill='none' stroke='%231f3b73' stroke-width='3.2' stroke-linecap='round'/%3E%3Crect x='5' y='13' width='22' height='17' rx='4' fill='%23f2c14e' stroke='%231f3b73' stroke-width='2'/%3E%3Ccircle cx='16' cy='20.5' r='2.4' fill='%231f3b73'/%3E%3Crect x='14.9' y='21' width='2.2' height='4.6' rx='1.1' fill='%231f3b73'/%3E%3C/svg%3E">
 <style>
 :root {
   --bg: #fbfaf7; --ink: #1d2230; --ink-2: #4a5163; --muted: #7c8293;
@@ -51,7 +51,6 @@ h2 small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 
 
 
 .pub { display: grid; grid-template-columns: 240px 1fr; gap: 26px; padding: 18px; margin: 0 -18px 14px; border-radius: 14px; }
-.pub.hl { background: var(--accent-soft); }
 .pub .thumb { position: relative; border-radius: 10px; overflow: hidden; aspect-ratio: 16/9; background: #000; align-self: start; }
 .pub .thumb video, .pub .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pub .thumb.img { background: #fff; border: 1px solid var(--line); }
@@ -109,14 +108,14 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
    <section id="research">
     <h2>Publications<small>* equal contribution</small></h2>
 
-    <article class="pub hl">
+    <article class="pub">
       <a class="thumb" href="https://rally-robot.github.io" target="_blank" rel="noopener">
         <video src="images/rally.mp4" poster="images/rally.jpg" autoplay muted loop playsinline preload="metadata" aria-label="RALLY teaser"></video>
       </a>
       <div>
         <p class="title"><a href="https://rally-robot.github.io" target="_blank" rel="noopener" style="color:inherit">Structuring Robotic Harnesses Through Adversarial and Collaborative Play</a></p>
         <p class="authors"><b>Hanjun Yoo*</b>, Kelvin Li*, Kian Hosseinkhani*, Kaito Suzuki, Youngwoon Lee, Ke Li, Trevor Darrell, Roei Herzig</p>
-        <p class="venue">arXiv · 2026</p>
+        <p class="venue">arXiv 2026</p>
         <p class="tldr">An agent plays against and alongside a robotic harness, turning self-improvement into a game. Refined only in simulation, the harness reaches 92.5% on new real-world tasks.</p>
         <div class="plinks">
           <a href="https://rally-robot.github.io" target="_blank" rel="noopener">[Project]</a>
@@ -128,8 +127,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       <a class="thumb img" href="https://agima.net/" target="_blank" rel="noopener"><img src="images/agima.jpg" alt="" loading="lazy"></a>
       <div>
         <p class="title"><a href="https://agima.net/" target="_blank" rel="noopener" style="color:inherit">Train An Imaginative Agent</a></p>
-        <p class="authors">Jiaxin Ge, Junyi Zhang, Tianning Chai, <b>Hanjun Yoo</b>, Chenyang Wang, Xiuyu Li, Weijia Shi, XuDong Wang, Sewon Min, Luke Zettlemoyer, Trevor Darrell, Haiwen Feng</p>
-        <p class="venue">arXiv · 2026</p>
+        <p class="authors">Jiaxin Ge*, Junyi Zhang*, Tianning Chai*, <b>Hanjun Yoo</b>, Chenyang Wang, Xiuyu Li, Weijia Shi, XuDong Wang, Sewon Min, Luke Zettlemoyer, Trevor Darrell, Haiwen Feng</p>
+        <p class="venue">arXiv 2026</p>
         <p class="tldr">Agima trains a single omni model to propose actions, imagine their outcomes, and plan over those imagined futures.</p>
         <div class="plinks">
           <a href="https://agima.net/" target="_blank" rel="noopener">[Project]</a>
@@ -142,8 +141,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       <a class="thumb img" href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener"><img src="images/cohub.jpg" alt="" loading="lazy"></a>
       <div>
         <p class="title"><a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener" style="color:inherit">CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</a></p>
-        <p class="authors">Hyunjin Park, Jebeom Chae, Minwoo Park, Sunghyun Park, <b>Hanjun Yoo</b>, Seoyeon Choi, Soochul Yoo, Joohwan Seo, Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi</p>
-        <p class="venue">arXiv · 2026</p>
+        <p class="authors">Hyunjin Park*, Jebeom Chae*, Minwoo Park*, Sunghyun Park, <b>Hanjun Yoo</b>, Seoyeon Choi, Soochul Yoo, Joohwan Seo, Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi</p>
+        <p class="venue">arXiv 2026</p>
         <p class="tldr">Ten collaborative tasks for teams of two or three humanoids under egocentric vision, with multi-operator VR teleoperation demonstrations.</p>
         <div class="plinks">
           <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener">[Project]</a>
@@ -157,7 +156,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
       <div>
         <p class="title"><a href="https://playful-rats.github.io/" target="_blank" rel="noopener" style="color:inherit">Playful Agentic Robot Learning</a></p>
         <p class="authors">Junyi Zhang*, Jiaxin Ge*, <b>Hanjun Yoo*</b>, Letian Fu, Zihan Yang, Yaowei Liu, Raj Saravanan, Shaofeng Yin, Justin Yu, Dantong Niu, Zirui Wang, Roei Herzig, Ken Goldberg, Yutong Bai, David M. Chan, Ion Stoica, Angjoo Kanazawa, Jiahui Lei, Haiwen Feng, Trevor Darrell</p>
-        <p class="venue">CoRL · 2026<span class="tag">Spotlight</span></p>
+        <p class="venue">CoRL 2026<span class="tag">Spotlight</span></p>
         <p class="tldr">RATs, a robotics agent team, builds a persistent library of robot-code skills through self-directed play before downstream tasks arrive.</p>
         <div class="plinks">
           <a href="https://playful-rats.github.io/" target="_blank" rel="noopener">[Project]</a>
