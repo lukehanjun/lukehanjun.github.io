@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hanjun Yoo</title>
-<meta name="description" content="Hanjun Yoo — robot learning.">
+<meta name="description" content="Hanjun Yoo. Robot learning: robots that keep improving through their own practice.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 14v-4a6 6 0 0 1 12 0v4' fill='none' stroke='%231f3b73' stroke-width='3.2' stroke-linecap='round'/%3E%3Crect x='5' y='13' width='22' height='17' rx='4' fill='%23f2c14e' stroke='%231f3b73' stroke-width='2'/%3E%3Ccircle cx='16' cy='20.5' r='2.4' fill='%231f3b73'/%3E%3Crect x='14.9' y='21' width='2.2' height='4.6' rx='1.1' fill='%231f3b73'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -62,6 +62,12 @@ h2 small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 
 .pub .tag { font-style: normal; font-size: 12px; font-weight: 650; color: var(--gold); border: 1px solid currentColor; border-radius: 5px; padding: 0 6px; margin-left: 6px; }
 .pub .tldr { margin: 0 0 10px; font-size: 14.5px; color: var(--ink-2); }
 .pub .plinks { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; font-weight: 600; }
+.rows { list-style: none; margin: 0 0 14px; padding: 0; }
+.rows li { display: grid; grid-template-columns: 112px 1fr; gap: 18px; padding: 7px 0; }
+.rows .when { color: var(--muted); font-size: 14px; padding-top: 2px; white-space: nowrap; }
+.rows .what { color: var(--ink); }
+.rows .what b { font-weight: 650; }
+.rows .sub { display: block; color: var(--ink-2); font-size: 14.5px; }
 .note { font-size: 13px; color: var(--muted); margin: -4px 0 14px; }
 
 footer { border-top: 1px solid var(--line); margin-top: 26px; padding: 22px 0 40px; color: var(--muted); font-size: 13.5px; }
@@ -73,6 +79,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   .photo { order: -1; width: 170px; }
   h1 { font-size: 32px; }
   .pub { grid-template-columns: 1fr; gap: 14px; }
+  .rows li { grid-template-columns: 1fr; gap: 0; }
 }
 </style>
 </head>
@@ -82,7 +89,9 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <a class="me" href="#">Hanjun Yoo</a>
     <ul>
-      <li><a href="#research">Publications</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#honors">Honors</a></li>
     </ul>
   </div>
 </nav>
@@ -92,20 +101,21 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
     <div>
       <h1>Hanjun Yoo</h1>
       <div class="bio">
-        <p>I work on <b>robot learning</b>. I was a visiting student at <a href="https://bair.berkeley.edu" target="_blank" rel="noopener">UC Berkeley</a>, where I worked with <a href="https://people.eecs.berkeley.edu/~trevor/" target="_blank" rel="noopener">Prof. Trevor Darrell</a>'s group.</p>
-        <p>I'm interested in how <b>foundation-model agents</b> can write, test and improve the programs that control robots, and in making that self-improvement work on <b>real hardware</b>.</p>
-        <p>Feel free to reach out if you'd like to chat or collaborate!</p>
+        <p>I am a senior at <a href="https://www.gist.ac.kr/en/" target="_blank" rel="noopener">GIST</a> in Korea, studying Electrical Engineering and Computer Science. In 2026 I was a visiting researcher at <a href="https://bair.berkeley.edu" target="_blank" rel="noopener">Berkeley AI Research</a>, working with <a href="https://people.eecs.berkeley.edu/~trevor/" target="_blank" rel="noopener">Prof. Trevor Darrell</a>'s group, and I continue to collaborate with the group.</p>
+        <p>My research asks how a <b>robot can keep getting better through its own practice</b>. I have worked on agents that practice on their own and keep what they learn as reusable skills, on a second agent that structures that practice, and on models that imagine the outcome of an action before taking it. I am also interested in robots that learn to work together.</p>
+        <p><b>I am applying to PhD programs for Fall 2027.</b> Feel free to reach out if you'd like to chat or collaborate!</p>
       </div>
       <ul class="links">
         <li><a href="mailto:lukehanjun@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.2V17h16V7.2l-8 5.6-8-5.6ZM5.4 7l6.6 4.6L18.6 7H5.4Z"/></svg>Email</a></li>
         <li><a href="https://scholar.google.com/citations?user=J7kLiHcAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 9l4 2.6V17c0 2.2 3.1 4 7 4s7-1.8 7-4v-5.4L21 10v6h2V9L12 2Zm5 15c0 .9-2 2-5 2s-5-1.1-5-2v-4.1l5 3.2 5-3.2V17Zm-5-3.3L4.7 9 12 4.3 19.3 9 12 13.7Z"/></svg>Scholar</a></li>
+        <li><a href="https://github.com/lukehanjun" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/hanjun-yoo-2063202b2/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a></li>
       </ul>
     </div>
-    <div class="photo"><img src="images/profile.jpg" alt="Hanjun Yoo at Twin Peaks, San Francisco" width="480" height="640"></div>
+    <div class="photo"><img src="images/profile.jpg" alt="Hanjun Yoo at Twin Peaks, San Francisco" width="600" height="800"></div>
   </header>
 
-   <section id="research">
+  <section id="publications">
     <h2>Publications<small>* equal contribution</small></h2>
 
     <article class="pub">
@@ -123,33 +133,6 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
         </div>
       </div>
     </article>
-    <article class="pub">
-      <a class="thumb img" href="https://agima.net/" target="_blank" rel="noopener"><img src="images/agima.jpg" alt="" loading="lazy"></a>
-      <div>
-        <p class="title"><a href="https://agima.net/" target="_blank" rel="noopener" style="color:inherit">Train An Imaginative Agent</a></p>
-        <p class="authors">Jiaxin Ge*, Junyi Zhang*, Tianning Chai*, <b>Hanjun Yoo</b>, Chenyang Wang, Xiuyu Li, Weijia Shi, XuDong Wang, Sewon Min, Luke Zettlemoyer, Trevor Darrell, Haiwen Feng</p>
-        <p class="venue">arXiv 2026</p>
-        <p class="tldr">Agima trains a single omni model to propose actions, imagine their outcomes, and plan over those imagined futures.</p>
-        <div class="plinks">
-          <a href="https://agima.net/" target="_blank" rel="noopener">[Project]</a>
-          <a href="https://arxiv.org/abs/2610.26845" target="_blank" rel="noopener">[arXiv]</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="pub">
-      <a class="thumb img" href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener"><img src="images/cohub.jpg" alt="" loading="lazy"></a>
-      <div>
-        <p class="title"><a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener" style="color:inherit">CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</a></p>
-        <p class="authors">Hyunjin Park*, Jebeom Chae*, Minwoo Park*, Sunghyun Park, <b>Hanjun Yoo</b>, Seoyeon Choi, Soochul Yoo, Joohwan Seo, Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi</p>
-        <p class="venue">arXiv 2026</p>
-        <p class="tldr">Ten collaborative tasks for teams of two or three humanoids under egocentric vision, with multi-operator VR teleoperation demonstrations.</p>
-        <div class="plinks">
-          <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener">[Project]</a>
-          <a href="https://arxiv.org/abs/2609.34782" target="_blank" rel="noopener">[arXiv]</a>
-        </div>
-      </div>
-    </article>
 
     <article class="pub">
       <a class="thumb img" href="https://playful-rats.github.io/" target="_blank" rel="noopener"><img src="images/rats.jpg" alt="" loading="lazy"></a>
@@ -164,12 +147,62 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
         </div>
       </div>
     </article>
+
+    <article class="pub">
+      <a class="thumb img" href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener"><img src="images/cohub.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="title"><a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener" style="color:inherit">CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration</a></p>
+        <p class="authors">Hyunjin Park*, Jebeom Chae*, Minwoo Park*, Sunghyun Park, <b>Hanjun Yoo</b>, Seoyeon Choi, Soochul Yoo, Joohwan Seo, Sarmad Idrees, Jae-Sang Hyun, Jongmin Lee, Roberto Horowitz, Youngwoon Lee, Jongeun Choi</p>
+        <p class="venue">ICLR 2027</p>
+        <p class="tldr">Ten collaborative tasks for teams of two or three humanoids under egocentric vision, with multi-operator VR teleoperation demonstrations.</p>
+        <div class="plinks">
+          <a href="https://meat124.github.io/CoHuB/" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2609.34782" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub">
+      <a class="thumb img" href="https://agima.net/" target="_blank" rel="noopener"><img src="images/agima.jpg" alt="" loading="lazy"></a>
+      <div>
+        <p class="title"><a href="https://agima.net/" target="_blank" rel="noopener" style="color:inherit">Train An Imaginative Agent</a></p>
+        <p class="authors">Jiaxin Ge*, Junyi Zhang*, Tianning Chai*, <b>Hanjun Yoo</b>, Chenyang Wang, Xiuyu Li, Weijia Shi, XuDong Wang, Sewon Min, Luke Zettlemoyer, Trevor Darrell, Haiwen Feng</p>
+        <p class="venue">arXiv 2026</p>
+        <p class="tldr">Agima trains a single omni model to propose actions, imagine their outcomes, and plan over those imagined futures.</p>
+        <div class="plinks">
+          <a href="https://agima.net/" target="_blank" rel="noopener">[Project]</a>
+          <a href="https://arxiv.org/abs/2610.26845" target="_blank" rel="noopener">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li><span class="when">2026 – now</span><span class="what"><b>Visiting Researcher</b>, Berkeley AI Research (BAIR), UC Berkeley<span class="sub">Prof. Trevor Darrell's group. On campus January to May 2026 as an exchange student; collaborating remotely since.</span></span></li>
+      <li><span class="when">2026</span><span class="what"><b>Undergraduate Researcher</b>, Seoul National University<span class="sub">Multi-humanoid collaboration benchmark (CoHuB).</span></span></li>
+      <li><span class="when">Fall 2025</span><span class="what"><b>Exchange Student</b>, School of Computing, KAIST</span></li>
+      <li><span class="when">2024</span><span class="what"><b>Research Intern</b>, LG AI Research<span class="sub">Document understanding.</span></span></li>
+      <li><span class="when">2021 – 2027</span><span class="what"><b>B.S. in Electrical Engineering and Computer Science</b>, GIST<span class="sub">Expected February 2027. GPA 4.38 / 4.5.</span></span></li>
+    </ul>
+  </section>
+
+  <section id="honors">
+    <h2>Honors</h2>
+    <ul class="rows">
+      <li><span class="when">2027</span><span class="what"><b>Summa Cum Laude</b> (highest honors), B.S., GIST<span class="sub">Graduating with the university's highest academic distinction, February 2027.</span></span></li>
+      <li><span class="when">2026</span><span class="what"><b>CoRL Spotlight</b>, Playful Agentic Robot Learning</span></li>
+      <li><span class="when">2025</span><span class="what"><b>Korea–U.S. Advanced Technology Youth Exchange Scholarship</b><span class="sub">National program, about 170 recipients.</span></span></li>
+      <li><span class="when"></span><span class="what"><b>National Science and Engineering Scholarship</b>, Korea Student Aid Foundation<span class="sub">Awarded for four years of undergraduate study.</span></span></li>
+      <li><span class="when"></span><span class="what"><b>1st place</b>, X-Ray Segmentation Competition</span></li>
+    </ul>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Hanjun Yoo</span>
+    <span>© 2026 Hanjun Yoo</span><span>Last updated December 2026</span>
   </div>
 </footer>
 </body>
